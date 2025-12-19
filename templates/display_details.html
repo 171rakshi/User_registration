@@ -1,0 +1,18 @@
+{% extends 'dummy.html' %}
+
+{% block title %}
+    <title>display_details Page</title>
+
+{% endblock %}
+
+
+{% block body_block %}
+<center>
+    <h1>displaying details of logged in user</h1>
+    <h1>name of the user is {{UO.username}}</h1>
+    <h1>email of the user is {{UO.email}}</h1>
+    <h1>address of the user is {{PO.address}}</h1>
+    <img src="{{PO.profile_pic.url}}" alt="not found">
+    </center>
+
+{% endblock %}

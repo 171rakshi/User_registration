@@ -1,0 +1,15 @@
+{% extends 'dummy.html' %}
+
+{% block body_block %}
+<center>
+    <h1>Registration</h1>
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        
+        {{ EUMFO.as_p }}
+        {{ EPMFO.as_p }}
+
+        <input type="submit" value="Register">
+    </form>
+</center>
+{% endblock %}
